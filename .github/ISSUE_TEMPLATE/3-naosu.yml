@@ -1,0 +1,18 @@
+name: 直してほしい所
+description: 使いにくい所、間違い、足りないもの
+title: "直してほしい所："
+body:
+  - type: markdown
+    attributes:
+      value: だれでも見られる場所です。名前や連絡先、発表前のことは書かないでください。
+  - type: textarea
+    id: a
+    attributes:
+      label: どの画面で、何に困りましたか
+      placeholder: "例：イベントの申し込みで、次に押す所が分からない"
+    validations:
+      required: true
+  - type: textarea
+    id: b
+    attributes:
+      label: どうなっていると良いですか

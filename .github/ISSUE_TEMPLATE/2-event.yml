@@ -1,0 +1,18 @@
+name: 抜けているイベント
+description: 一覧にない、過去の活動
+title: "抜けているイベント："
+body:
+  - type: markdown
+    attributes:
+      value: だれでも見られる場所です。名前や連絡先、発表前のことは書かないでください。
+  - type: textarea
+    id: a
+    attributes:
+      label: 時期と内容
+      placeholder: "例：2026年6月、〇〇大学と交流会"
+    validations:
+      required: true
+  - type: textarea
+    id: b
+    attributes:
+      label: 補足があれば
